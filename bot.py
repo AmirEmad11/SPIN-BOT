@@ -32,7 +32,7 @@ API_HASH = "1dc2174831fb753d96568cf83f510b80"
 PHONE = "+201285162937"
 PASSWORD = "Wasd4949@"
 BOT_TOKEN = "8441523610:AAHyaG2VmEJUK3Qc9SDcmbNU3P9yo7W6GQ8"
-CHANNEL_IDENTIFIER = "@casts112"
+CHANNEL_IDENTIFIER = 2879978778
 TIMEZONE = pytz.timezone('Africa/Cairo')
 
 if not API_ID or not API_HASH:
@@ -283,8 +283,7 @@ async def send_apple_game():
             col = random.randint(0, columns - 1)
             base_grid[row_index][col] = "🍎"
         grid_text = "\n".join("".join(row) for row in base_grid)
-        game_text = f"✅ اشاره جديده ✅\nالاشاره لمده ٥ دقائق ⏰\n🍏 Apple oF Fortune 🍏\n\n{grid_text}\n\n‼️الاشاره تعمل فقط لمن استعمل الرمز الترويجي VIP11 عن التسجيل بحساب جديد\n‼️اقل ايداع عشان الإشارات تشتغل معاك هو  195 جنيه و في حاله الايداع بمبلغ اقل من 195 هتخسر للاسف\nرابط التسجيل : 🔥🔥\nhttps://redirspinner.com/2rTO?p=%2Fregistration%2F
-لو عندك مشكلة او استفسارات تواصل مع : @elharam110"
+        game_text = f"✅ اشاره جديده ✅\nالاشاره لمده ٥ دقائق ⏰\n🍏 Apple oF Fortune 🍏\n\n{grid_text}\n\n‼️الاشاره تعمل فقط لمن استعمل الرمز الترويجي VIP11 عن التسجيل بحساب جديد\n‼️اقل ايداع عشان الإشارات تشتغل معاك هو  195 جنيه و في حاله الايداع بمبلغ اقل من 195 هتخسر للاسف\nرابط التسجيل : 🔥🔥 https://redirspinner.com/2rTO?p=%2Fregistration%2F\n\nلو عندك مشكلة او استفسارات تواصل مع : @elharam110"
         await send_text_safe(user_client, user_target_channel, game_text)
         log.info(f"✅ [{datetime.now(TIMEZONE)}] نموذج لعبة التفاحة تم إرساله")
         await asyncio.sleep(300)
